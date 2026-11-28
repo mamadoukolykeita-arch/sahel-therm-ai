@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+*.zip
+data/mali_grid_2000_2026.csv
+.env
+.agents/
+.claude/
+*.webloc

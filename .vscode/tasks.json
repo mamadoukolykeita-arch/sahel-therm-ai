@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "SAHEL-THERM : installer les dépendances",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python -m pip install -r requirements.txt",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "SAHEL-THERM : pipeline démo",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python run_pipeline.py --demo",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "SAHEL-THERM : tests",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python -m unittest discover -s tests -v",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "SAHEL-THERM : app web (mobile)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python -m streamlit run app.py --server.address 0.0.0.0 --server.port 8501",
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

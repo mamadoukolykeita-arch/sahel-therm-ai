@@ -1,0 +1,29 @@
+SAHEL-THERM AI - TOUS LES LIENS
+
+1. Sur ce Mac (navigateur) :
+   http://localhost:8501
+
+2. Sur ton téléphone / PC sur le MÊME Wi-Fi :
+   http://192.168.1.24:8501
+   (ne pas utiliser localhost sur le téléphone : pour lui, localhost = le téléphone)
+
+3. Pour tes amis à distance (n'importe où) :
+   https://rescue-birth-longitude-catherine.trycloudflare.com
+
+QR CODE (vrai fichier image, lisible par la caméra du téléphone) :
+   /Users/mamadoukolykeita/Desktop/SAHEL-THERM IA/QR_CODE_SAHEL.png
+Le QR code pointe vers le lien public n°3. Il a été testé : il se décode correctement.
+Pour le scanner : ouvre l'image sur le Mac et scanne l'écran, ou envoie l'image sur le téléphone.
+
+APRÈS AVOIR ÉTEINT LE MAC, une seule commande :
+
+   cd "/Users/mamadoukolykeita/Desktop/SAHEL-THERM IA"
+   ./partager.sh
+
+Le script relance l'application et le tunnel public, puis affiche le NOUVEAU lien
+et régénère QR_CODE_SAHEL.png. L'ancien lien et l'ancien QR code ne fonctionnent plus.
+
+Garde le Mac allumé pendant les tests de tes amis.
+
+Les liens publics Cloudflared sont temporaires : pour une URL permanente, il faut
+déployer sur Streamlit Cloud avec un compte GitHub.

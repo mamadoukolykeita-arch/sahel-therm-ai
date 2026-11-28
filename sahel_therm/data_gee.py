@@ -21,11 +21,25 @@ CHUNK = 600  # nombre de cellules par requete (evite les depassements de memoire
 
 def init_ee(project=None):
     import ee
+
+    def initialize():
+        if project:
+            ee.Initialize(project=project)
+        else:
+            ee.Initialize()
+
     try:
-        ee.Initialize(project=project)
+        initialize()
     except Exception:
-        ee.Authenticate()
-        ee.Initialize(project=project)
+        print("Connexion a Google Earth Engine : une fenetre du navigateur va s'ouvrir.")
+        ee.Authenticate(auth_mode="localhost")
+        try:
+            initialize()
+        except Exception as err:
+            raise RuntimeError(
+                "Authentification reussie mais aucun projet Google Cloud n'est detecte. "
+                "Relance avec : python run_pipeline.py --gee --project TON_PROJET"
+            ) from err
     return ee
 
 

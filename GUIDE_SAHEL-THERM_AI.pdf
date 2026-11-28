@@ -1,123 +1,763 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/Producer (pypdf)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 10 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 12 0 R
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 13 0 R 14 0 R 15 0 R ]
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (http://localhost:8501)
->> /Border [ 0 0 0 ] /Rect [ 216.1811 392.1383 292.2561 403.1383 ] /Subtype /Link /Type /Annot
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2485
 >>
+stream
+Gau`T>>H20(4PFJ*6h-H&T1\C]if%q![Qe<j8rre`DT[B$XBBDl)o3H^Yc5pD.>X3]H0P#L"gb73p1nR?CVirgjZ.]dCTu"hK.[/NGaUMN_cEk3ZB)e5N).(U$IAgRrF8%^kindnK+!eO=)1U%VJ'I]6Id%`Dk_8i(Uj1j3]7[$(#mG8@YfGi-S5[`EnMrd=cffY(rofFSb-G1cujd*KPrI5#S#UNrM(#muRH-]=afsiEI4KUXAP[?[ilnI_fY9]7.94Y%RcJo=;uGhm(AHEm$V`D=9mB]"G(42-'4/6m8jk7Zu8#eT.B^Xic5BZ6:gk9%H><2$O^c9j?M4<0CqZ6=btn4dRnSGF9D1h_#%X7KPMp/I=V"]mpp]X#==L8TI0Jb*gIlCA\9+47E@L=R`Y>6Q!.0L3XVkDY.Tc/7C5q?PlP((?.J\8<5iS<m4NK(59tDTh,uY(0P8%J!nj6O&n;LG'T9(&"R*bQ2.sYCRstX#<dcm4U8#$;)AKi8_Gpmf&Y%c0nWdeoscTH8P@;qUVSJ(,oN#V:e$,FbU]C;%JG^J9G`<QMDhXZ##2+tL[eS]#PiW>2rkpCXd2G:L2Oeb.eV;qqRu:?[[,fT<EnE$8,q)gPjA+fk)cUED<Qc%l#]h[3HU9_B<lF5$4Y+L+uKMiHNpdPS81W-AU8:?ha-*Ap@jo_cQ!^TIXnC>e2r@n4!BQa'D"!bdi*[Nr:l*GLfap!;0R^+e3jq1;OM*5B#\<UqU1dkplq--/-a@*S<Icr<VoI#X`_-nn+,K'C`t45S?TmZTp%jdV91RHecZ.Q-4iWRJ;1S]8<>ZJ#*Y;Q(E1*e:)4I1_=Pqjq#&[4eHH#/Z^S0YU8fu6=tk0YOsMVPCfP,G_\K"#Zk$0ZW`9N,F[[Z(FEp8c40)AplCdXbW\2%X%?!)j8$^DT!]^.J0&(tIU:DAX/AQ5k#2WP/3?j8G5NL);HH3_3]MTO\JDH?sK,4C'>m34pgr/B_q#nbBhWb?M4jSuF,UO>6P&>cYa0+>5&e;:Qn.$4p@`PJMiMk!.)c$Q83hbF^Zb=1t"%+!f+r?HK]e?^IH`=@hSBBu#QdoIYJDkMBc>VbP@!T/'Rct;+6\HgdlFj,nped7+WmW/1DcJiP5BK$#koSHCkCg&_k&.H42Z.BuI3DMSNY$8DI*-\@C>tf+`e6lj5"BV.pb(h>?c[K+pNd_'l_:>\9A!sUjC?j?PsIYT-*UHh/^HFKkXR1W?-VV(Z0u\IZS.%7%K`?"i*em!P[g88XTh^.$8NP\h-UN*!*SKqq!0QLY7$Q\_QUAphK:(2jHHn=^ib%E_gP<F#?">=%ZbXS3gFWR$8Y#m7LUof9\g!a;gP<O>KX1CjtHf(_%Q+P'Pf7VRFT5S9:$a%OuVU!J9#>H@JDQ!B6:O+k>SL`UVX`lag>lk[In/4EkT-d)B$T$eNeho8()oOT,@UO1$,.nq2agU="aZaT`,:K+k6'*g)D_`h@F+O40JSrB)Z+u*TqD.Z0*p3bVT&)#5)a#\/^I$LYE?4"pgp'8R'l_;73"hZa.)>\t-o+ErAtgWfW7D+4@6,-b#MBV1VrqMgU$6s4[QX\1U?i4M`jXcl\0bPs5I(N"!a\ATq^WX\H.BI4ICf*s5_M=hn^UJDP<X!MdU8@ckf77bn.?UJ=sHdW.%>o]<(-iq_I&\]*V,Dq%7o]II\6R783,1*89K??b'iK%j>#TiS3f25YV&`/Ljog";A![Ag6hP?ZS0q`/Cg\mE+c4WgFM"8QLCAPsJ)1%ZLN%Op%?mdi-C61bjbDUQ@3)M"2DbV`u+1RNU$Um"TPB689:r:/h;]CRgdpZ:tHRJU_,,H!$Z%Y&0oQSkX--Yj!T/t`AeZW\bK.RtB[Z53!4#Hr=Ra&aY+iV;d`c"rlPDO#&p#]><7$@m!F#T]:M+;MHC,olc7RWl)3l:B1M51dSn,G;'TI$:;*OnDTm4_Fa])Mch@q8hD1gb#Z?(s!jTRe"ZnDu*R.Vnt8D"U]2t>$J],TNcW:HJ-#`qla%,q$t(SkWS)f23!'^]NW\F8ap3Dkrm^2)]Bu*?0:@*)GhIK_N+11amP%;4;=f0=b%kV'h:?)'LqsW'V>2$6c$J96V#P>lsN6Tra]uCMLe=+R\A$$Wk1dc09\o0/X//tRC&BJ1Y>r^Y!M@!G(=DJb2tR!CrAu:E*hRB;f(>;X4Q3q8'r6;7hX3-'*!%!e*+A;c(1O7,UZZC*A/uF)E:lnbbYF&2XB\Vj_%ROb$J8m6=ZFOSqo3"5i%NY`Y_um]skfn%0!X:>]0+n_rW6B]2d=67tV.6Z,1)G[_YW[BLrmMmu@YAb=o>>:',M1Nsj1brW6^OG=sl(o0UOl_FmnTPeDbi+=H!$)l.'bo&mK%1Qa*hRiR*%@]PP<fo,%>Wfe5l6Bf*_%.#/!gC#l;5+%9U$?KX^_k"-Kb/M(2-r3@=X`l9G0lUG#c\#-O(14,QBMS4crVf4Ijb=Ikn6]`n1dD~>
+endstream
 endobj
 6 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (http://192.168.1.24:8501)
->> /Border [ 0 0 0 ] /Rect [ 216.1811 373.1383 308.3381 384.1383 ] /Subtype /Link /Type /Annot
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
 >>
 endobj
 7 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://rescue-birth-longitude-catherine.trycloudflare.com)
->> /Border [ 0 0 0 ] /Rect [ 216.1811 354.1383 428.7576 365.1383 ] /Subtype /Link /Type /Annot
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Annots [ 5 0 R 6 0 R 7 0 R ] /Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Contents 14 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 10 0 obj
 <<
-/PageMode /UseNone /Pages 12 0 R /Type /Catalog
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
 >>
 endobj
 11 0 obj
 <<
-/Author (Guide projet) /CreationDate (D:20261126201741+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261126201741+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (GUIDE D'UTILISATION - SAHEL-THERM AI) /Trapped /False
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2356
 >>
+stream
+Gau0E>uTdn(4;`]EGDP_2R='ef_OBLJgJW;$bKZb]h_U))Fm@UfTMBXe?H]:qoD>7/AjGd"%A_.[Q[lC]$CsC[IG2kf/+j9RS`;qVDt9kN8ea)V9'U7-h$K[`N))t8^nh.UR28a3#]0Y6Tg.-nR0#o/+,njRcG0,pi5_@`!s%l6_!G4)AD?tj[,:hUT)V#ZM-3O8r[2XM^XHVV8=aXkr1ADSk2_m$gT*E2nkZ"0(%+8[(bu#@bIQ!+a!Kccr*sl^1:pLVG%e+A'3V4^MhPC-]XN?.s[@kk[j<82,6R)ASGG6/hH`V<G@i?Fi1'R=eedQW5qRW>>&k%o8Be!MeP4TWpKS1[-eOqr<L*`6.egg&3bS24P[e5MYk;?18$%5pP-S=U@tN+O8?Z`1&N99^3,SAr+D6>]F0^*7#*[+-neM+>"R2+gqE<HHTRQYSh#QP9P)2++nn0XqC@T-2g9U(#FNGkVpi/9#D5OA4H)">DN)2?qg78P(98pR2,^2^C*",a@*G&KfYoKJn+n/%fHrD`U0+A+&tG=nQ"9q^;S/@hE1L41QdeZ>Z'EFmDKFrs'?]8iGZEb[>Zc33$h_:P&1^hTn5SDnX@KFus8DrTFdVmf6b5.npE8jN&(.pE'qBdi!FuLFBapBOj>e$EC=87gA<_cXbEn#=Y<7>=j4gB/EaIs/dR#L]F\9j-Eu^0q,6Us/[16Z:hYpZf29,&8S-goeVD;L%(J#>Z@0Og],P8b`E[i`KebeZ%ckMr>kL:F3SC$1G@n$Gk)`qobT?$snD:7+fUe*$lT)/UE1N^=h,FXW\/oD-,`KnZud\;3gb4shEMt)kGqn$)A\B^qP?sQs0*^q"R-0UOI0FA^ci"n6$F"e'%T)Wq\HGt]J.dVWaI!U'XeYK7haa%qpmB`kBUKTqUL>BOAE-mQ"]iAa.h)j^JW4^X/&:Kar<8#*QeFWdXX7a:Nr(WK.8/`f[i]T%rq5l>G"]O`rl":3^XA#JaGeV?Ql^kSMd+I9E=YN4i]>,AIe$1QPR2<k8er)RCDgCC"@,;f3pINWT<+\o[c9OC`?mCB0P[^a@q"TD(6NKDS0i^L-a;F**Ss'9B(`K)B%P;6,?/doI&r?k#2WuLT,lZ/D=>IffjnLb##]^ZfPU$fsS4GqU;s\0ID5G-,(Su0i=k=8<?Dk,J);$!>B,OgO^FRB*0'8<L591bFVR(Ge&1o/PFCI"*k(s&*d8P;"#F7o0B^DhSK`/?1=W;C4e<I&3Y+?KKY7uU0i/5.MLC8jMJdY=_B*&d\nlCVf:c'n`.^R.c;\<gdFA,,hQ5Q-]b[d"81+Fe,#@8W4YCTDloLc<iO3RA04(DbnI8d(2Em.Q,@=:.F/'6l["bKigC9CXVaE,XIl7@?6Oa[4`8':G3`4h;N5%m8%1A_O/ZJ%-1dF&qSI?a.fUL#_@`q8n\WG(.Z*d%^YBK-t@.7(#1frq+(Xa0UHCC:mm<u0>[@2(%.`?"sRf9K&\S^L<!n[/;]OR]\uUbG_GhO<g1<[ob+a3rdi;m`\;5EF,#-D/>FkB)#P4nB=U/Psn`'5Z_F2-/Q$]YS%&,e;F)_?5@j')q?cY7MuKb*UK4N/I06^4:s)$;*IN.?;!$gQbD\8rsL@';410gg_XPp8#]&<F@(YoRee^i51e4VOUB@.24=nMd=F=+F&8?8f,=>I./,:o"0niGD:#IT/0VE[9@YUKOa+d*)aifTYV>dWB()?4!"?HF)cFb3W(^or&7tqIY6M#J_')*s0k64!*PT)6a1^G$nW1#[)OBGUV3Q\gLImRc^`5kf.Fog1SHF`OMjuIJXBe5aX[)F8PMSh-<)r7@H#AQ$]e"ob'Gr*OrL82U;^#Mmh\H3)#R?j%h=]c=.)a]=a1;kpG:KN%>H.'p:agGH\f:HA)em!7EDS'j4kSX:^G*U%Hi9T[:<?N-VqNZQ9L&%dNt\"(Kj0A5<Mj^kfHmXF6l15YQjXS_&C71;Nu=;[Q8sFC^nDthiJG%B5H6?0%X7sC[6p"Q<^3/G[\^A4<ghJT7r%H??(S>LKnjOUS3@YqNnUIX(;65Ie&dUs/C(LFnHSdX3+;mfqq6D"ZteR/!m<Cpn[emB>fkjq/)]XN9CBkYP8MR[CfeBA:?iVV>Kdfj8B3nr0DklQ:P"Z.'bIWT]=&%_agS)hNc_CQ5pcQ-G<tT7nMY_hT4$3[$@^Ms(2-#Ym)u\O5'F]E>pK8$5mT(iGMrn'g^QLF^#&+9c$SDSb.:\:u,=`J`N*A[R46'4iZn;,U(?In`u1Xc#']YO*!BG4?aiWq%PBBaJ,rq.*i\b]C?8Co@Bq[?PW#,:EOY*KR<;7j8,#k:a?5'9<RA88]7-)o"!4EHM7pX`6Je~>
+endstream
 endobj
 12 0 obj
 <<
-/Count 2 /Kids [ 8 0 R 9 0 R ] /Type /Pages
 >>
 endobj
 13 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2485
+/A <<
+/S /URI
+/Type /Action
+/URI (http\072\057\057localhost\0728501)
 >>
-stream
-Gau`T>>H20(4PFJ*6h-H&T1\C]if%q![Qe<j8rre`DT[B$XBBDl)o3H^Yc5pD.>X3]H0P#L"gb73p1nR?CVirgjZ.]dCTu"hK.[/NGaUMN_cEk3ZB)e5N).(U$IAgRrF8%^kindnK+!eO=)1U%VJ'I]6Id%`Dk_8i(Uj1j3]7[$(#mG8@YfGi-S5[`EnMrd=cffY(rofFSb-G1cujd*KPrI5#S#UNrM(#muRH-]=afsiEI4KUXAP[?[ilnI_fY9]7.94Y%RcJo=;uGhm(AHEm$V`D=9mB]"G(42-'4/6m8jk7Zu8#eT.B^Xic5BZ6:gk9%H><2$O^c9j?M4<0CqZ6=btn4dRnSGF9D1h_#%X7KPMp/I=V"]mpp]X#==L8TI0Jb*gIlCA\9+47E@L=R`Y>6Q!.0L3XVkDY.Tc/7C5q?PlP((?.J\8<5iS<m4NK(59tDTh,uY(0P8%J!nj6O&n;LG'T9(&"R*bQ2.sYCRstX#<dcm4U8#$;)AKi8_Gpmf&Y%c0nWdeoscTH8P@;qUVSJ(,oN#V:e$,FbU]C;%JG^J9G`<QMDhXZ##2+tL[eS]#PiW>2rkpCXd2G:L2Oeb.eV;qqRu:?[[,fT<EnE$8,q)gPjA+fk)cUED<Qc%l#]h[3HU9_B<lF5$4Y+L+uKMiHNpdPS81W-AU8:?ha-*Ap@jo_cQ!^TIXnC>e2r@n4!BQa'D"!bdi*[Nr:l*GLfap!;0R^+e3jq1;OM*5B#\<UqU1dkplq--/-a@*S<Icr<VoI#X`_-nn+,K'C`t45S?TmZTp%jdV91RHecZ.Q-4iWRJ;1S]8<>ZJ#*Y;Q(E1*e:)4I1_=Pqjq#&[4eHH#/Z^S0YU8fu6=tk0YOsMVPCfP,G_\K"#Zk$0ZW`9N,F[[Z(FEp8c40)AplCdXbW\2%X%?!)j8$^DT!]^.J0&(tIU:DAX/AQ5k#2WP/3?j8G5NL);HH3_3]MTO\JDH?sK,4C'>m34pgr/B_q#nbBhWb?M4jSuF,UO>6P&>cYa0+>5&e;:Qn.$4p@`PJMiMk!.)c$Q83hbF^Zb=1t"%+!f+r?HK]e?^IH`=@hSBBu#QdoIYJDkMBc>VbP@!T/'Rct;+6\HgdlFj,nped7+WmW/1DcJiP5BK$#koSHCkCg&_k&.H42Z.BuI3DMSNY$8DI*-\@C>tf+`e6lj5"BV.pb(h>?c[K+pNd_'l_:>\9A!sUjC?j?PsIYT-*UHh/^HFKkXR1W?-VV(Z0u\IZS.%7%K`?"i*em!P[g88XTh^.$8NP\h-UN*!*SKqq!0QLY7$Q\_QUAphK:(2jHHn=^ib%E_gP<F#?">=%ZbXS3gFWR$8Y#m7LUof9\g!a;gP<O>KX1CjtHf(_%Q+P'Pf7VRFT5S9:$a%OuVU!J9#>H@JDQ!B6:O+k>SL`UVX`lag>lk[In/4EkT-d)B$T$eNeho8()oOT,@UO1$,.nq2agU="aZaT`,:K+k6'*g)D_`h@F+O40JSrB)Z+u*TqD.Z0*p3bVT&)#5)a#\/^I$LYE?4"pgp'8R'l_;73"hZa.)>\t-o+ErAtgWfW7D+4@6,-b#MBV1VrqMgU$6s4[QX\1U?i4M`jXcl\0bPs5I(N"!a\ATq^WX\H.BI4ICf*s5_M=hn^UJDP<X!MdU8@ckf77bn.?UJ=sHdW.%>o]<(-iq_I&\]*V,Dq%7o]II\6R783,1*89K??b'iK%j>#TiS3f25YV&`/Ljog";A![Ag6hP?ZS0q`/Cg\mE+c4WgFM"8QLCAPsJ)1%ZLN%Op%?mdi-C61bjbDUQ@3)M"2DbV`u+1RNU$Um"TPB689:r:/h;]CRgdpZ:tHRJU_,,H!$Z%Y&0oQSkX--Yj!T/t`AeZW\bK.RtB[Z53!4#Hr=Ra&aY+iV;d`c"rlPDO#&p#]><7$@m!F#T]:M+;MHC,olc7RWl)3l:B1M51dSn,G;'TI$:;*OnDTm4_Fa])Mch@q8hD1gb#Z?(s!jTRe"ZnDu*R.Vnt8D"U]2t>$J],TNcW:HJ-#`qla%,q$t(SkWS)f23!'^]NW\F8ap3Dkrm^2)]Bu*?0:@*)GhIK_N+11amP%;4;=f0=b%kV'h:?)'LqsW'V>2$6c$J96V#P>lsN6Tra]uCMLe=+R\A$$Wk1dc09\o0/X//tRC&BJ1Y>r^Y!M@!G(=DJb2tR!CrAu:E*hRB;f(>;X4Q3q8'r6;7hX3-'*!%!e*+A;c(1O7,UZZC*A/uF)E:lnbbYF&2XB\Vj_%ROb$J8m6=ZFOSqo3"5i%NY`Y_um]skfn%0!X:>]0+n_rW6B]2d=67tV.6Z,1)G[_YW[BLrmMmu@YAb=o>>:',M1Nsj1brW6^OG=sl(o0UOl_FmnTPeDbi+=H!$)l.'bo&mK%1Qa*hRiR*%@]PP<fo,%>Wfe5l6Bf*_%.#/!gC#l;5+%9U$?KX^_k"-Kb/M(2-r3@=X`l9G0lUG#c\#-O(14,QBMS4crVf4Ijb=Ikn6]`n1dD~>endstream
+/Border [ 0 0 0 ]
+/Rect [ 216.1811 392.1383 292.2561 403.1383 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 14 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2356
+/A <<
+/S /URI
+/Type /Action
+/URI (http\072\057\057192\056168\0561\05624\0728501)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 216.1811 373.1383 308.3381 384.1383 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057sahel\055therm\055ai\056onrender\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 216.1811 354.1383 428.7576 365.1383 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Length 6469
 >>
 stream
-Gau0E>uTdn(4;`]EGDP_2R='ef_OBLJgJW;$bKZb]h_U))Fm@UfTMBXe?H]:qoD>7/AjGd"%A_.[Q[lC]$CsC[IG2kf/+j9RS`;qVDt9kN8ea)V9'U7-h$K[`N))t8^nh.UR28a3#]0Y6Tg.-nR0#o/+,njRcG0,pi5_@`!s%l6_!G4)AD?tj[,:hUT)V#ZM-3O8r[2XM^XHVV8=aXkr1ADSk2_m$gT*E2nkZ"0(%+8[(bu#@bIQ!+a!Kccr*sl^1:pLVG%e+A'3V4^MhPC-]XN?.s[@kk[j<82,6R)ASGG6/hH`V<G@i?Fi1'R=eedQW5qRW>>&k%o8Be!MeP4TWpKS1[-eOqr<L*`6.egg&3bS24P[e5MYk;?18$%5pP-S=U@tN+O8?Z`1&N99^3,SAr+D6>]F0^*7#*[+-neM+>"R2+gqE<HHTRQYSh#QP9P)2++nn0XqC@T-2g9U(#FNGkVpi/9#D5OA4H)">DN)2?qg78P(98pR2,^2^C*",a@*G&KfYoKJn+n/%fHrD`U0+A+&tG=nQ"9q^;S/@hE1L41QdeZ>Z'EFmDKFrs'?]8iGZEb[>Zc33$h_:P&1^hTn5SDnX@KFus8DrTFdVmf6b5.npE8jN&(.pE'qBdi!FuLFBapBOj>e$EC=87gA<_cXbEn#=Y<7>=j4gB/EaIs/dR#L]F\9j-Eu^0q,6Us/[16Z:hYpZf29,&8S-goeVD;L%(J#>Z@0Og],P8b`E[i`KebeZ%ckMr>kL:F3SC$1G@n$Gk)`qobT?$snD:7+fUe*$lT)/UE1N^=h,FXW\/oD-,`KnZud\;3gb4shEMt)kGqn$)A\B^qP?sQs0*^q"R-0UOI0FA^ci"n6$F"e'%T)Wq\HGt]J.dVWaI!U'XeYK7haa%qpmB`kBUKTqUL>BOAE-mQ"]iAa.h)j^JW4^X/&:Kar<8#*QeFWdXX7a:Nr(WK.8/`f[i]T%rq5l>G"]O`rl":3^XA#JaGeV?Ql^kSMd+I9E=YN4i]>,AIe$1QPR2<k8er)RCDgCC"@,;f3pINWT<+\o[c9OC`?mCB0P[^a@q"TD(6NKDS0i^L-a;F**Ss'9B(`K)B%P;6,?/doI&r?k#2WuLT,lZ/D=>IffjnLb##]^ZfPU$fsS4GqU;s\0ID5G-,(Su0i=k=8<?Dk,J);$!>B,OgO^FRB*0'8<L591bFVR(Ge&1o/PFCI"*k(s&*d8P;"#F7o0B^DhSK`/?1=W;C4e<I&3Y+?KKY7uU0i/5.MLC8jMJdY=_B*&d\nlCVf:c'n`.^R.c;\<gdFA,,hQ5Q-]b[d"81+Fe,#@8W4YCTDloLc<iO3RA04(DbnI8d(2Em.Q,@=:.F/'6l["bKigC9CXVaE,XIl7@?6Oa[4`8':G3`4h;N5%m8%1A_O/ZJ%-1dF&qSI?a.fUL#_@`q8n\WG(.Z*d%^YBK-t@.7(#1frq+(Xa0UHCC:mm<u0>[@2(%.`?"sRf9K&\S^L<!n[/;]OR]\uUbG_GhO<g1<[ob+a3rdi;m`\;5EF,#-D/>FkB)#P4nB=U/Psn`'5Z_F2-/Q$]YS%&,e;F)_?5@j')q?cY7MuKb*UK4N/I06^4:s)$;*IN.?;!$gQbD\8rsL@';410gg_XPp8#]&<F@(YoRee^i51e4VOUB@.24=nMd=F=+F&8?8f,=>I./,:o"0niGD:#IT/0VE[9@YUKOa+d*)aifTYV>dWB()?4!"?HF)cFb3W(^or&7tqIY6M#J_')*s0k64!*PT)6a1^G$nW1#[)OBGUV3Q\gLImRc^`5kf.Fog1SHF`OMjuIJXBe5aX[)F8PMSh-<)r7@H#AQ$]e"ob'Gr*OrL82U;^#Mmh\H3)#R?j%h=]c=.)a]=a1;kpG:KN%>H.'p:agGH\f:HA)em!7EDS'j4kSX:^G*U%Hi9T[:<?N-VqNZQ9L&%dNt\"(Kj0A5<Mj^kfHmXF6l15YQjXS_&C71;Nu=;[Q8sFC^nDthiJG%B5H6?0%X7sC[6p"Q<^3/G[\^A4<ghJT7r%H??(S>LKnjOUS3@YqNnUIX(;65Ie&dUs/C(LFnHSdX3+;mfqq6D"ZteR/!m<Cpn[emB>fkjq/)]XN9CBkYP8MR[CfeBA:?iVV>Kdfj8B3nr0DklQ:P"Z.'bIWT]=&%_agS)hNc_CQ5pcQ-G<tT7nMY_hT4$3[$@^Ms(2-#Ym)u\O5'F]E>pK8$5mT(iGMrn'g^QLF^#&+9c$SDSb.:\:u,=`J`N*A[R46'4iZn;,U(?In`u1Xc#']YO*!BG4?aiWq%PBBaJ,rq.*i\b]C?8Co@Bq[?PW#,:EOY*KR<;7j8,#k:a?5'9<RA88]7-)o"!4EHM7pX`6Je~>endstream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 765.7008 cm
+q
+.619608 .105882 .196078 rg
+BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL 43.73838 0 Td (GUIDE D'UTILISATION - SAHEL-THERM AI) Tj T* -43.73838 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 746.7008 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (Cartographie, analyse et prediction des temperatures de surface au Mali \(2000-2026\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 727.7008 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (G\351n\351r\351 le 26 novembre 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 714.7008 cm
+Q
+q
+1 0 0 1 62.69291 680.7008 cm
+q
+.168627 .105882 .090196 rg
+BT 1 0 0 1 0 9 Tm /F2 13 Tf 22 TL (1. Environnement install\351) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 648.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (Environnement Python 3.13 dans le dossier .venv \(le Python 3.15 du syst\350me \351tait incompatible avec) Tj T* (numpy/scipy\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 616.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (Toutes les biblioth\350ques de requirements.txt sont install\351es, plus watchdog. Les versions exactes sont dans) Tj T* (requirements.lock.txt.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 584.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL -0.066455 Tw (Donn\351es de d\351monstration : 47 061 lignes, 1 743 cellules, ann\351es 2000-2026. Le mod\350le ML est \351valu\351 \(RMSE) Tj T* 0 Tw (0,79 C, meilleur que la tendance seule et la persistance\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 575.7008 cm
+Q
+q
+1 0 0 1 62.69291 541.7008 cm
+q
+.168627 .105882 .090196 rg
+BT 1 0 0 1 0 9 Tm /F2 13 Tf 22 TL (2. Lancer l'application) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 509.7008 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (Depuis VS Code : ouvrir le dossier du projet, puis Terminal > Run Task\205 > \253 SAHEL-THERM : app web) Tj T* (\(mobile\) \273.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 492.7008 cm
+q
+.952941 .952941 .952941 rg
+n 1 -5 473.8898 21 re f*
+Q
+q
+BT 1 0 0 1 6 2.7 Tm 11 TL /F3 8.3 Tf .133333 .133333 .133333 rg (cd ") Tj (/Users/mamadoukolykeita/Documents/SAHEL-THERM IA) Tj (" ./start.sh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 473.7008 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (Le script affiche l) Tj (') Tj (URL locale et l) Tj (') Tj (IP du Mac. Le serveur \351coute sur 0.0.0.0:8501.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 464.7008 cm
+Q
+q
+1 0 0 1 62.69291 430.7008 cm
+q
+.168627 .105882 .090196 rg
+BT 1 0 0 1 0 9 Tm /F2 13 Tf 22 TL (3. Les trois liens) Tj T* ET
+Q
+Q
+q
+1 0 0 1 63.77953 348.7008 cm
+q
+.964706 .905882 .784314 rg
+n 0 76 467.7165 -19 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 61 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Usage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152.4016 61 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (Lien) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Mac \(ce navigateur\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152.4016 42 cm
+q
+.043137 .431373 .309804 rg
+.043137 .431373 .309804 RG
+n 0 1.4375 m 76.075 1.4375 l S
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (http://localhost:8501) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 23 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (T\351l\351phone / PC du m\352me Wi-Fi) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152.4016 23 cm
+q
+.043137 .431373 .309804 rg
+.043137 .431373 .309804 RG
+n 0 1.4375 m 92.157 1.4375 l S
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (http://192.168.1.24:8501) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (Lien permanent) Tj T* ET
+Q
+Q
+q
+1 0 0 1 152.4016 4 cm
+q
+.043137 .431373 .309804 rg
+.043137 .431373 .309804 RG
+n 0 1.4375 m 212.5765 1.4375 l S
+BT 1 0 0 1 0 2.5 Tm /F1 8.5 Tf 11 TL (https://sahel-therm-ai.onrender.com) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.733333 .733333 .733333 RG
+.4 w
+n 0 76 m 467.7165 76 l S
+n 0 0 m 467.7165 0 l S
+n 0 0 m 0 76 l S
+n 467.7165 0 m 467.7165 76 l S
+n 0 57 m 467.7165 57 l S
+n 0 38 m 467.7165 38 l S
+n 0 19 m 467.7165 19 l S
+n 147.4016 0 m 147.4016 76 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 343.7008 cm
+Q
+q
+1 0 0 1 62.69291 311.7008 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (Important : sur le t\351l\351phone, ne pas utiliser localhost \(le t\351l\351phone parle de lui-m\352me\). Utiliser l) Tj (') Tj (IP du Mac ou le) Tj T* (lien permanent ci-dessus.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 302.7008 cm
+Q
+q
+1 0 0 1 62.69291 257.7008 cm
+q
+BT 1 0 0 1 0 29.5 Tm -0.080702 Tw 13 TL /F1 9.5 Tf 0 0 0 rg (QR CODE SCANNABLE : QR_CODE_SAHEL.png, dans le dossier du projet. C) Tj (') Tj (est une vraie image \(pas un QR) Tj T* 0 Tw (ASCII\), v\351rifi\351e comme lisible par la cam\351ra. Ouvre l) Tj (') Tj (image sur le Mac ou sur le t\351l\351phone pour scanner.) Tj T* (Le QR code pointe deja vers le lien permanent.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 248.7008 cm
+Q
+q
+1 0 0 1 62.69291 214.7008 cm
+q
+.168627 .105882 .090196 rg
+BT 1 0 0 1 0 9 Tm /F2 13 Tf 22 TL (4. Faire des tests) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 195.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Tests automatises \(6 tests, environ 3 secondes\) :) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 167.7008 cm
+q
+.952941 .952941 .952941 rg
+n 1 -5 473.8898 32 re f*
+Q
+q
+BT 1 0 0 1 6 13.7 Tm 11 TL /F3 8.3 Tf .133333 .133333 .133333 rg (cd ") Tj (/Users/mamadoukolykeita/Documents/SAHEL-THERM IA) Tj (" source .venv/bin/activate python -m) Tj T* (unittest discover -s tests -v) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 148.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 148.7008 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (structure du CSV, tendances finies, score d) Tj (') Tj (exposition entre 0 et 100 et 4 classes pr\351sentes ;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 129.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 129.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (s\351ries, corr\351lations, carte RGBA/Folium ;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 110.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 110.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (le mod\350le ML bat la persistance et les pr\351visions/probabilit\351s sont valides.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 91.70079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Pipeline complet en ligne de commande :) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 74.70079 cm
+q
+.952941 .952941 .952941 rg
+n 1 -5 473.8898 21 re f*
+Q
+q
+.133333 .133333 .133333 rg
+BT 1 0 0 1 6 2.7 Tm /F3 8.3 Tf 11 TL (python run_pipeline.py --demo) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+17 0 obj
+<<
+/Length 6812
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 62.69291 761.7008 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (Test manuel dans l) Tj (') Tj (application : onglet Carte \(bouger l) Tj (') Tj (ann\351e, changer la variable, toucher la carte\), \311volution,) Tj T* (Facteurs, Pr\351diction \(sc\351narios pluie/v\351g\351tation et seuil\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 752.7008 cm
+Q
+q
+1 0 0 1 62.69291 718.7008 cm
+q
+.168627 .105882 .090196 rg
+BT 1 0 0 1 0 9 Tm /F2 13 Tf 22 TL (5. Architecture du syst\350me) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 686.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 18 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 686.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (config.py : ann\351es, bo\356te g\351ographique, grille de 0,25 degre \(environ 28 km\), saison chaude mars-mai,) Tj T* (chemins des donn\351es.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 667.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 667.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (geo.py : contour approche du Mali, villes, bandes de latitude, grille, distance haversine, ville la plus proche.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 635.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 18 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 635.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (data_demo.py : g\351n\351rateur de donn\351es simul\351es \(pluie d\351croissante vers le nord, NDVI, LST, ilot de chaleur) Tj T* (de Bamako, bruit\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 616.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 616.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (data_gee.py : vraies donn\351es via Google Earth Engine \(MODIS LST/NDVI, CHIRPS, SRTM, contour LSIB\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 584.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 18 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 584.7008 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (analysis.py : tendance Theil-Sen + Mann-Kendall, indice d) Tj (') Tj (exposition 60 % LST recent + 40 % tendance,) Tj T* (corr\351lations spatiales et temporelles.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 552.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 18 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 552.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (model.py : tendance lineaire par cellule + HistGradientBoosting sur les anomalies, validation temporelle) Tj T* (2021+, pr\351vision recursive a 5 ans avec incertitude gaussienne.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 533.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 533.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (viz.py : image RGBA de la grille et carte Folium \(fond satellite Esri, contour, villes, barre de couleurs\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 514.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 514.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (app.py : interface Streamlit, 5 onglets, cache des calculs, selection de cellule par clic.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 495.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 495.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (run_pipeline.py : le m\352me calcul en ligne de commande.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 486.7008 cm
+Q
+q
+1 0 0 1 62.69291 452.7008 cm
+q
+.168627 .105882 .090196 rg
+BT 1 0 0 1 0 9 Tm /F2 13 Tf 22 TL (6. Apr\350s extinction du Mac) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 435.7008 cm
+q
+.952941 .952941 .952941 rg
+n 1 -5 473.8898 21 re f*
+Q
+q
+BT 1 0 0 1 6 2.7 Tm 11 TL /F3 8.3 Tf .133333 .133333 .133333 rg (cd ") Tj (/Users/mamadoukolykeita/Documents/SAHEL-THERM IA) Tj (" ./partager.sh) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 403.7008 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (Le site est heberge sur Render. Aucun script a lancer : le Mac peut rester eteint.) Tj T* (Le lien ci-dessus est permanent.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 384.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Le lien public et les consignes sont aussi dans LIEN_PARTAGE.txt.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 375.7008 cm
+Q
+q
+1 0 0 1 62.69291 341.7008 cm
+q
+.168627 .105882 .090196 rg
+BT 1 0 0 1 0 9 Tm /F2 13 Tf 22 TL (7. Limites a connaitre) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 309.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 18 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 309.7008 cm
+q
+BT 1 0 0 1 0 16.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (Le mode demo est simule : bandeau jaune dans l) Tj (') Tj (application. Pour des resultats scientifiques, lancer python) Tj T* (run_pipeline.py --gee avec un compte Google Earth Engine.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 290.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 290.7008 cm
+q
+BT 1 0 0 1 0 3.5 Tm 13 TL /F1 9.5 Tf 0 0 0 rg (La LST n) Tj (') Tj (est pas la temperature de l) Tj (') Tj (air ; les nuages ne sont pas filtres finement.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 271.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 271.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Le contour du Mali est approximatif en mode demo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 252.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 252.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Les previsions a plusieurs annees sont indicatives.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 233.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 233.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Le lien public est permanent et le Mac peut rester eteint.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 224.7008 cm
+Q
+q
+1 0 0 1 62.69291 190.7008 cm
+q
+.168627 .105882 .090196 rg
+BT 1 0 0 1 0 9 Tm /F2 13 Tf 22 TL (8. Fichiers crees ou modifies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 171.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 171.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (.venv/ \(Python 3.13\), requirements.lock.txt, start.sh, partager.sh, LIEN_PARTAGE.txt ;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 152.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 5 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 152.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (.vscode/tasks.json, .vscode/launch.json, .vscode/settings.json ;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 120.7008 cm
+BT /F1 8 Tf 9.6 TL ET
+0 0 0 rg
+BT 1 0 0 1 -2 18 Tm (\177) Tj T* ET
+Q
+q
+1 0 0 1 72.69291 120.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (tests/test_smoke.py ; README.md reecrit ; sahel_therm/viz.py \(fond CartoDB remplace par un fond Esri) Tj T* (gratuit\).) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 xref
-0 15
+0 18
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000436 00000 n 
-0000000609 00000 n 
-0000000785 00000 n 
-0000000995 00000 n 
-0000001230 00000 n 
-0000001435 00000 n 
-0000001505 00000 n 
-0000001808 00000 n 
-0000001874 00000 n 
-0000004451 00000 n 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000120 00000 n 
+0000000186 00000 n 
+0000000419 00000 n 
+0000002996 00000 n 
+0000003047 00000 n 
+0000003154 00000 n 
+0000003266 00000 n 
+0000003371 00000 n 
+0000003572 00000 n 
+0000006021 00000 n 
+0000006043 00000 n 
+0000006229 00000 n 
+0000006427 00000 n 
+0000006636 00000 n 
+0000013158 00000 n 
 trailer
 <<
-/ID 
-[<a2b6aaefa664d4e466033fa6095ca8c5><a2b6aaefa664d4e466033fa6095ca8c5>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 11 0 R
-/Root 10 0 R
-/Size 15
+/Size 18
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-6899
+20023
 %%EOF

@@ -74,17 +74,16 @@ Pour connaître l'IP du Mac : `ipconfig getifaddr en0`.
 Astuce mobile : dans Chrome, menu ⋮ → « Ajouter à l'écran d'accueil » : l'app se lance comme une appli.
 Le fond de carte satellite nécessite Internet sur le téléphone.
 
-## 3bis. Partager avec des amis à distance
+## 3bis. Lien permanent et téléphone
 
-Les trois liens sont récapitulés dans `LIEN_PARTAGE.txt` :
+**Lien permanent (n'expire pas) :** https://sahel-therm-ai.onrender.com
 
-- sur ce Mac : `http://localhost:8501`
-- sur le téléphone (même Wi-Fi) : `http://192.168.1.24:8501`
-- pour tes amis à distance : `https://rescue-birth-longitude-catherine.trycloudflare.com`
+À envoyer à tes amis : ils peuvent l'ouvrir n'importe où, même si ton Mac est éteint.
+Le QR code correspondant est `QR_CODE_SAHEL.png` (vérifié comme scannable).
 
-Un QR code lisible se trouve dans `QR_CODE_SAHEL.png` (vérifié comme scannable).
-Après extinction du Mac, relance `./partager.sh` : il affiche le nouveau lien et régénère le QR code PNG.
-N'utilise pas `localhost` sur le téléphone : pour lui, `localhost` désigne le téléphone lui-même.
+Liens locaux (quand le Mac est allumé) : `http://localhost:8501` sur le Mac,
+`http://192.168.1.24:8501` sur le téléphone du même Wi-Fi. N'utilise pas `localhost` sur le téléphone.
+Le partage Cloudflared (`./partager.sh`) n'est plus nécessaire pour tes amis.
 
 ## 4. Passer aux vraies données satellitaires
 
@@ -94,11 +93,13 @@ N'utilise pas `localhost` sur le téléphone : pour lui, `localhost` désigne le
    (le bandeau « démo » disparaît). Pour revenir à la démo, supprimez ce fichier.
 4. Vérifiez la date de fin des images MODIS : si la saison chaude 2026 est incomplète, mettez `YEAR_END = 2025` dans `sahel_therm/config.py`.
 
-## 5. En ligne (gratuit, accessible partout)
+## 5. En ligne (déjà déployé)
 
-Poussez le dossier sur GitHub (avec le CSV réel) et déployez sur **Streamlit Community Cloud** :
-https://share.streamlit.io — choisissez le dépôt, le fichier `app.py`, puis déployez.
-Ouvrez le lien sur le téléphone et ajoutez-le à l'écran d'accueil.
+Dépôt GitHub : https://github.com/mamadoukolykeita-arch/sahel-therm-ai
+Hébergement : Render (Docker), URL fixe https://sahel-therm-ai.onrender.com
+
+Pour installer sur le téléphone : iPhone → Safari → Partager → Sur l'écran d'accueil ;
+Android → Chrome → menu ⋮ → Installer l'application. Voir `DEPLOY_CLOUD.md`.
 
 ## Dépannage
 

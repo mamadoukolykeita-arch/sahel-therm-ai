@@ -1,56 +1,32 @@
-# Déploiement permanent - SAHEL-THERM AI
+# Hébergement permanent - SAHEL-THERM AI ✅
 
-Objectif : une URL fixe qui n'expire jamais, accessible sur téléphone et par tes amis.
+**EN LIGNE :** https://sahel-therm-ai.onrender.com
 
-## 1. Mettre le code sur GitHub (une seule fois)
+Le site est déployé sur Render depuis le dépôt GitHub :
+https://github.com/mamadoukolykeita-arch/sahel-therm-ai
 
-Le dépôt sera créé et poussé avec la commande :
+- Le `Dockerfile` installe les dépendances et lance Streamlit sur le port fourni par Render.
+- Le `render.yaml` décrit le service gratuit.
+- `static/` contient le manifeste, le service worker et les icônes pour installer l'app sur téléphone.
 
-```bash
-gh repo create TON_PSEUDO/sahel-therm-ai --public --source . --remote origin --push
-```
+## Installer sur le téléphone
 
-Remplace `TON_PSEUDO` par ton identifiant GitHub. Si le dépôt existe déjà :
+- iPhone : Safari → **Partager** → **Sur l'écran d'accueil**.
+- Android : Chrome → menu ⋮ → **Installer l'application**.
 
-```bash
-git remote add origin https://github.com/TON_PSEUDO/sahel-therm-ai.git
-git push -u origin main
-```
-
-## 2. Déployer sur Streamlit Community Cloud (gratuit)
-
-1. Ouvre https://share.streamlit.io et connecte-toi avec **GitHub**.
-2. Clique sur **New app**.
-3. Choisis : repository `sahel-therm-ai`, branch `main`, main file `app.py`.
-4. Clique sur **Deploy**.
-
-Tu obtiens une URL permanente du type :
-
-```text
-https://TON_PSEUDO-sahel-therm-ai.streamlit.app
-```
-
-Elle ne change plus, même si tu éteins ton Mac.
-
-## 3. Installer sur le téléphone (appli)
-
-- iPhone : ouvre l'URL dans Safari → bouton **Partager** → **Sur l'écran d'accueil**.
-- Android : ouvre l'URL dans Chrome → menu ⋮ → **Installer l'application** / **Ajouter à l'écran d'accueil**.
-
-L'icône `S` apparaît sur l'écran d'accueil et l'app s'ouvre en plein écran.
-
-## 4. Mettre à jour après une modification
+## Mettre à jour
 
 ```bash
+cd "/Users/mamadoukolykeita/Documents/SAHEL-THERM IA"
 git add .
 git commit -m "Mise à jour"
 git push
 ```
 
-Streamlit Cloud redéploie automatiquement en quelques minutes.
+Render redéploie automatiquement en quelques minutes. Le lien ne change pas.
 
-## Notes
+## À savoir
 
-- Le mode démonstration est inclus (`data/mali_grid_DEMO.csv`) : l'app fonctionne tout de suite.
-- `static/` contient le manifeste, le service worker et les icônes PWA.
-- Pour les vraies données satellitaires, il faudra un compte Google Earth Engine (le mode `--gee` reste local).
+- Plan gratuit : le service s'endort après inactivité ; première visite ~50 secondes.
+- Ton Mac peut rester éteint : l'application tourne dans le cloud.
+- Pour les vraies données satellitaires, il faut un compte Google Earth Engine et lancer le pipeline en local avec `--gee`.

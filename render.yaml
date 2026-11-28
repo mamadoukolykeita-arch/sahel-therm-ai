@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: sahel-therm-ai
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /_stcore/health

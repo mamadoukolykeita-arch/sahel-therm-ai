@@ -3,5 +3,6 @@ services:
     name: sahel-therm-ai
     runtime: docker
     plan: free
+    autoDeploy: true
     dockerfilePath: ./Dockerfile
     healthCheckPath: /_stcore/health

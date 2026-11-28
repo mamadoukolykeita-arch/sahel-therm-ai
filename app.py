@@ -29,7 +29,7 @@ div[data-testid="stMetric"] {background:#F6E7C8; border-radius:12px; padding:8px
 div[data-testid="stMetric"] * {color:#2B1B17 !important;}
 button[data-baseweb="tab"] {font-weight: 600;}
 </style>
-<link rel="manifest" href="/static/manifest.webmanifest">
+<link rel="manifest" href="/app/static/manifest.webmanifest">
 <meta name="theme-color" content="#9E1B32">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -43,7 +43,7 @@ st.components.v1.html("""
 (function () {
   var target = (window.parent && window.parent !== window) ? window.parent : window;
   if (target.navigator && target.navigator.serviceWorker) {
-    target.navigator.serviceWorker.register('/static/sw.js').catch(function () {});
+    target.navigator.serviceWorker.register('/app/static/sw.js').catch(function () {});
   }
 })();
 </script>

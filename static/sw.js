@@ -1,24 +1,30 @@
-const CACHE = 'sahel-therm-v1';
-const SHELL = ['/', '/static/manifest.webmanifest', '/static/icon-192.png', '/static/icon-512.png'];
+// Service worker minimal pour l'installation sur téléphone.
+// Il ne met PAS en cache les fichiers JavaScript de Streamlit : cela cassait
+// le chargement des modules dynamiques (Slider, Radio, Metric...).
+const CACHE = 'sahel-therm-v2';
+const SHELL = ['/static/manifest.webmanifest', '/static/icon-192.png', '/static/icon-512.png'];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+  event.waitUntil(
+    caches.open(CACHE)
+      .then((cache) => cache.addAll(SHELL))
+      .then(() => self.skipWaiting())
+      .catch(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
 });
 
 self.addEventListener('fetch', (event) => {
-  const req = event.request;
-  if (req.method !== 'GET') return;
-  const url = new URL(req.url);
-  if (url.pathname.startsWith('/_stcore') || url.pathname.startsWith('/api')) return;
-  event.respondWith(
-    fetch(req).then((response) => {
-      const copy = response.clone();
-      caches.open(CACHE).then((cache) => cache.put(req, copy));
-      return response;
-    }).catch(() => caches.match(req).then((hit) => hit || caches.match('/')))
-  );
+  const url = new URL(event.request.url);
+  if (url.pathname === '/static/manifest.webmanifest' || url.pathname.startsWith('/static/icon-')) {
+    event.respondWith(caches.match(event.request).then((hit) => hit || fetch(event.request)));
+  }
+  // Tout le reste (Streamlit, _stcore, données) est géré normalement par le navigateur.
 });

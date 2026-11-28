@@ -29,4 +29,4 @@ Render redéploie automatiquement en quelques minutes. Le lien ne change pas.
 
 - Plan gratuit : le service s'endort après inactivité ; première visite ~50 secondes.
 - Ton Mac peut rester éteint : l'application tourne dans le cloud.
-- Pour les vraies données satellitaires, il faut un compte Google Earth Engine et lancer le pipeline en local avec `--gee`.
+- Pour les vraies données satellitaires : voir `SERVICE_ACCOUNT.md` (compte de service, sans connexion interactive) ou lancer `./passer_au_reel.sh` (connexion Google classique). Les deux méthodes publient automatiquement le CSV sur le site.

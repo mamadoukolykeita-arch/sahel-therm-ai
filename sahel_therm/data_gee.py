@@ -9,6 +9,8 @@ Jeux de donnees (identifiants du catalogue Earth Engine) :
 
 Usage :  python run_pipeline.py --gee --project VOTRE_PROJET_GCP
 """
+import json
+import os
 import time
 
 import numpy as np
@@ -20,7 +22,33 @@ CHUNK = 600  # nombre de cellules par requete (evite les depassements de memoire
 
 
 def init_ee(project=None):
+    """Initialise Earth Engine.
+
+    Trois chemins, dans cet ordre :
+      1. Compte de service : variable EE_SERVICE_ACCOUNT_JSON (chemin vers une cle JSON).
+         Aucune connexion interactive, ideal pour un terminal ou un serveur.
+      2. Identifiants deja presents (ee.Initialize classique).
+      3. Connexion interactive (fenetre du navigateur) en dernier recours.
+    """
     import ee
+
+    project = project or os.environ.get("EE_PROJECT")
+    key_path = os.environ.get("EE_SERVICE_ACCOUNT_JSON")
+
+    if key_path:
+        key_path = os.path.expanduser(key_path)
+        if not os.path.isfile(key_path):
+            raise FileNotFoundError(f"Fichier de cle introuvable : {key_path}")
+        with open(key_path, "r", encoding="utf-8") as fh:
+            info = json.load(fh)
+        email = info.get("client_email")
+        project = project or info.get("project_id")
+        if not email or not project:
+            raise ValueError("Cle JSON invalide : client_email ou project_id manquant.")
+        credentials = ee.ServiceAccountCredentials(email, key_path)
+        ee.Initialize(credentials=credentials, project=project)
+        print(f"Earth Engine connecte avec le compte de service : {email}")
+        return ee
 
     def initialize():
         if project:

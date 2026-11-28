@@ -9,3 +9,10 @@ data/mali_grid_2000_2026.csv
 .agents/
 .claude/
 *.webloc
+
+# Cle privee Earth Engine : ne jamais publier
+*.private-key.json
+*service-account*.json
+*earthengine*.json
+*-ee-*.json
+.keys/
